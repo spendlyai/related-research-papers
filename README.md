@@ -45,6 +45,8 @@ All references below:
 |------------|---------|------|--------|------|---------|------------------------|
 | SoK: Stablecoins | Jiahua Xu et al. | 2020 | arXiv | https://arxiv.org/abs/2508.02403 | Systematization of knowledge on stablecoins. | Supports stablecoin-based AI service payments. |
 | A Survey on Central Bank Digital Currency | John Kiff et al. | 2020 | IMF | https://www.imf.org/-/media/files/publications/wp/2020/english/wpiea2020104-print-pdf.pdf | Explores architectures and privacy models of CBDCs. | Relevant for future fiat-native AI payment integration. |
+| The Geography of Cryptocurrency and Stablecoin Usage | Raphael Auer, Jon Frost | 2022 | BIS Quarterly Review | https://www.bis.org/publ/qtrpdf/r_qt2203.pdf | Analyzes global adoption patterns of cryptocurrencies and stablecoins across jurisdictions. | Helps inform regional stablecoin usage, regulatory exposure, and cross-border payment design for Spendly AI. |
+
 
 ---
 
