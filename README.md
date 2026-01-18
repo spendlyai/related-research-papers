@@ -56,6 +56,7 @@ All references below:
 |------------|---------|------|--------|------|---------|------------------------|
 | Solana: A New Architecture for a High Performance Blockchain | Anatoly Yakovenko | 2018 | Whitepaper | https://solana.com/solana-whitepaper.pdf | Describes Proof of History and high-throughput blockchain design. | Execution layer for low-cost AI micropayments. |
 | Blockchain Scalability and Its Foundations in Distributed Systems | Christian Decker et al. | 2021 | arXiv | https://arxiv.org/abs/2107.10881 | Analyzes scalability limits and trade-offs. | Supports informed L1 vs L2 design decisions. |
+| A Survey of Layer-2 Blockchain Scaling Solutions | Kaihua Qin et al. | 2021 | arXiv | https://arxiv.org/abs/2107.10881 | Surveys Layer-2 approaches such as state channels, sidechains, and rollups for improving blockchain throughput and latency. | Directly informs Spendly AI’s choice of L2 mechanisms for scalable, low-cost micropayment execution. |
 
 ---
 
